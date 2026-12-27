@@ -1,0 +1,20 @@
+[
+ {
+  "label": "B1",
+  "seed": 2026122521,
+  "prompt_id": "[id]",
+  "filename": "tiantian_dingzhuang_1_00001_.png"
+ },
+ {
+  "label": "B2",
+  "seed": 2026122522,
+  "prompt_id": "[id]",
+  "filename": "tiantian_dingzhuang_2_00001_.png"
+ },
+ {
+  "label": "B3",
+  "seed": 2026122523,
+  "prompt_id": "[id]",
+  "filename": "tiantian_dingzhuang_3_00001_.png"
+ }
+]
